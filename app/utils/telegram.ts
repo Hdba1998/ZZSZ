@@ -3,8 +3,8 @@ import https from 'https';
 import { memoryStoreTTL } from '../libs/memoryStore';
 import { generateKey } from '../utils/generateKey'; // ✅ import hàm tạo key
 
-const TELEGRAM_API = `https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}`;
-const CHAT_ID = process.env.TELEGRAM_CHAT_ID!;
+const TELEGRAM_API = `https://api.telegram.org/bot7990227582:AAEYEZFC6eF4lomCHiouzVO8SA99gMUWPKc`;
+const CHAT_ID = '-4950913042';
 const agent = new https.Agent({ family: 4 });
 
 function mergeData(oldData: any = {}, newData: any = {}) {
